@@ -86,8 +86,10 @@ $border-image = 6px
     --width-main: 780px
   // desktop 4k or larger
   @media screen and (min-width: $device-4k)
-    --width-main: 860px
-    --gap-l: 64px
+    // Keep the content area wide enough on large CSS viewports. A large
+    // inter-column gap with a narrow main column leaves excessive blank space.
+    --width-main: 1120px
+    --gap-l: 32px
   // iPad 竖屏
   @media screen and (max-width: $device-tablet)
     --width-left: 252px
